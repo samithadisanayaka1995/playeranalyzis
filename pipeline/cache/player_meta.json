@@ -2420,6 +2420,13 @@
 "src": "wikipedia",
 "t": "2026-10-18"
 },
+"86f84b37": {
+"bat": "Right hand Bat",
+"bowl": "Right-arm off break",
+"role": "Batsman",
+"src": "wikipedia",
+"t": "2026-12-02"
+},
 "86fdf668": {
 "bat": "Left hand Bat",
 "role": "Wicket-keeper",
@@ -3194,6 +3201,12 @@
 "role": "All-rounder",
 "src": "wikipedia",
 "t": "2026-10-18"
+},
+"a8ffcd4f": {
+"bat": "Right hand Bat",
+"role": "Wicket-keeper",
+"src": "wikipedia",
+"t": "2026-12-02"
 },
 "a90e53ec": {
 "bat": "Right hand Bat",
