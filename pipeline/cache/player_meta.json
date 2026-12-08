@@ -443,6 +443,12 @@
 "src": "wikipedia",
 "t": "2026-10-18"
 },
+"20afc7e7": {
+"bat": "Right hand Bat",
+"role": "Batting all-rounder",
+"src": "wikipedia",
+"t": "2026-12-08"
+},
 "211aeb65": {
 "bat": "Right hand Bat",
 "bowl": "Right-arm off-break",
@@ -2148,6 +2154,12 @@
 "role": "Bowler",
 "src": "wikipedia",
 "t": "2026-10-18"
+},
+"7923a51d": {
+"bat": "Left hand Bat",
+"role": "Opening Batter",
+"src": "wikipedia",
+"t": "2026-12-08"
 },
 "792d0178": {
 "bat": "Right hand Bat",
