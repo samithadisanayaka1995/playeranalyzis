@@ -984,9 +984,10 @@
 "t": "2026-10-18"
 },
 "3d42a82b": {
-"err": "no wikipedia infobox",
+"bat": "Right hand Bat",
+"role": "Opening Batter",
 "src": "wikipedia",
-"t": "2026-10-18"
+"t": "2026-12-12"
 },
 "3d5d51a5": {
 "bat": "Left hand Bat",
@@ -3715,6 +3716,11 @@
 "role": "Bowling All-rounder",
 "src": "wikipedia",
 "t": "2026-10-18"
+},
+"c5d8f3da": {
+"err": "no wikipedia infobox",
+"src": "wikipedia",
+"t": "2026-12-12"
 },
 "c6625a26": {
 "bat": "Right hand Bat",
