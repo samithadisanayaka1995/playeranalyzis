@@ -2336,6 +2336,11 @@
 "src": "wikipedia",
 "t": "2026-10-18"
 },
+"82509e8a": {
+"err": "no wikipedia infobox",
+"src": "wikipedia",
+"t": "2026-12-13"
+},
 "83558266": {
 "bat": "Right hand Bat",
 "bowl": "Right-arm leg break",
@@ -3324,6 +3329,11 @@
 "role": "Batter",
 "src": "wikipedia",
 "t": "2026-10-18"
+},
+"ae494d45": {
+"err": "no wikipedia infobox",
+"src": "wikipedia",
+"t": "2026-12-13"
 },
 "af6c03bc": {
 "err": "no wikipedia infobox",
