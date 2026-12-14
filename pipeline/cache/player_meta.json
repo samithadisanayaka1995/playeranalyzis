@@ -3247,6 +3247,13 @@
 "src": "wikipedia",
 "t": "2026-10-18"
 },
+"aa3c7a7a": {
+"bat": "Right hand Bat",
+"bowl": "Right-arm off break",
+"role": "Bowler",
+"src": "wikipedia",
+"t": "2026-12-14"
+},
 "aa467af0": {
 "bat": "Left hand Bat",
 "bowl": "Slow left-arm orthodox",
@@ -3707,6 +3714,13 @@
 "role": "Bowling All-rounder",
 "src": "wikipedia",
 "t": "2026-10-18"
+},
+"c56fc66d": {
+"bat": "Left hand Bat",
+"bowl": "Slow left-arm orthodox",
+"role": "Batter",
+"src": "wikipedia",
+"t": "2026-12-14"
 },
 "c58b0108": {
 "bat": "Right hand Bat",
