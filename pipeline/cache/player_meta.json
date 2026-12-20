@@ -578,6 +578,11 @@
 "src": "wikipedia",
 "t": "2026-10-18"
 },
+"27f59ff8": {
+"err": "no wikipedia infobox",
+"src": "wikipedia",
+"t": "2026-12-20"
+},
 "27fc5808": {
 "bat": "Right hand Bat",
 "bowl": "Right-arm medium-fast",
@@ -1553,6 +1558,12 @@
 "role": "Middle-Order-Batter",
 "src": "wikipedia",
 "t": "2026-10-18"
+},
+"57bdbc16": {
+"bat": "Right hand Bat",
+"role": "Wicket-keeper",
+"src": "wikipedia",
+"t": "2026-12-20"
 },
 "583ce32c": {
 "bat": "Left hand Bat",
@@ -2559,6 +2570,13 @@
 "role": "All-rounder",
 "src": "wikipedia",
 "t": "2026-10-18"
+},
+"8ca1f93a": {
+"bat": "Right hand Bat",
+"bowl": "Right-arm medium",
+"role": "Bowler",
+"src": "wikipedia",
+"t": "2026-12-20"
 },
 "8d25271a": {
 "bat": "Left hand Bat",
