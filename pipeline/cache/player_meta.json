@@ -2442,6 +2442,13 @@
 "src": "wikipedia",
 "t": "2026-10-18"
 },
+"86b4bf88": {
+"bat": "Right hand Bat",
+"bowl": "Right-arm leg break",
+"role": "Bowler",
+"src": "wikipedia",
+"t": "2026-12-23"
+},
 "86e80bff": {
 "bat": "Left hand Bat",
 "bowl": "Slow left-arm orthodox spin",
@@ -4113,6 +4120,11 @@
 "err": "no wikipedia infobox",
 "src": "wikipedia",
 "t": "2026-10-18"
+},
+"da4f9274": {
+"err": "no wikipedia infobox",
+"src": "wikipedia",
+"t": "2026-12-23"
 },
 "da61a9af": {
 "bat": "Right hand Bat",
