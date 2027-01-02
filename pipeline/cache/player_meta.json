@@ -860,9 +860,8 @@
 "t": "2026-10-18"
 },
 "369b8bfc": {
-"err": "no wikipedia infobox",
 "src": "wikipedia",
-"t": "2026-10-18"
+"t": "2027-01-02"
 },
 "36dfa62e": {
 "bat": "Right hand Bat",
@@ -3320,6 +3319,13 @@
 "src": "wikipedia",
 "t": "2026-10-18"
 },
+"ac2e7ec0": {
+"bat": "Left hand Bat",
+"bowl": "Right-arm off spin",
+"role": "Bowler",
+"src": "wikipedia",
+"t": "2027-01-02"
+},
 "ac56b5a7": {
 "bat": "Left hand Bat",
 "bowl": "Right-arm off break",
@@ -3361,6 +3367,12 @@
 "role": "Batter",
 "src": "wikipedia",
 "t": "2026-10-18"
+},
+"ade5c0c0": {
+"bat": "Right hand Bat",
+"bowl": "Right-arm medium",
+"src": "wikipedia",
+"t": "2027-01-02"
 },
 "ae494d45": {
 "err": "no wikipedia infobox",
